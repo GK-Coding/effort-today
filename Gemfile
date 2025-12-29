@@ -53,7 +53,7 @@ gem "rack-cors", "~> 3.0"
 
 gem "dotenv-rails", "~> 3.1"
 
-gem "httparty", "~> 0.23.2"
+gem "httparty", "~> 0.24.0"
 
 gem "clerk-sdk-ruby", "~> 4.1", require: "clerk"
 
